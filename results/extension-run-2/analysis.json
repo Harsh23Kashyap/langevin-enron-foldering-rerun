@@ -1,0 +1,269 @@
+{
+ "cohort": [
+  "beck-s",
+  "lokay-m",
+  "williams-w3",
+  "farmer-d"
+ ],
+ "primary_tuned_linear_minus_lmm": {
+  "a": "SVM-linear-tuned",
+  "b": "LMM",
+  "emails": 9812,
+  "diff_points": 7.878,
+  "ci95": [
+   7.052,
+   8.693
+  ],
+  "a_only_correct": 1212,
+  "b_only_correct": 439,
+  "discordant_rate": 0.1683,
+  "per_user_diff_points": {
+   "beck-s": 12.126,
+   "lokay-m": 9.452,
+   "williams-w3": 4.856,
+   "farmer-d": 6.81
+  }
+ },
+ "primary_decision": {
+  "label": "tuned linear SVM ahead by more than the margin",
+  "h1_supported": true,
+  "margin_points": 2.0
+ },
+ "floors": {
+  "precision_floor_met": true,
+  "discordant_floor_met": true
+ },
+ "positive_control_lmm_minus_best_default_svm": {
+  "a": "LMM",
+  "b": "SVM-p",
+  "emails": 9812,
+  "diff_points": 27.874,
+  "ci95": [
+   26.733,
+   28.995
+  ],
+  "a_only_correct": 3340,
+  "b_only_correct": 605,
+  "discordant_rate": 0.4021,
+  "per_user_diff_points": {
+   "beck-s": 22.843,
+   "lokay-m": 22.514,
+   "williams-w3": 33.828,
+   "farmer-d": 29.722
+  }
+ },
+ "lmm_minus_gmm": {
+  "a": "LMM",
+  "b": "GMM",
+  "emails": 9812,
+  "diff_points": 3.71,
+  "ci95": [
+   2.813,
+   4.627
+  ],
+  "a_only_correct": 1123,
+  "b_only_correct": 759,
+  "discordant_rate": 0.1918,
+  "per_user_diff_points": {
+   "beck-s": 1.692,
+   "lokay-m": 9.63,
+   "williams-w3": 3.05,
+   "farmer-d": 1.271
+  }
+ },
+ "rbf_gamma1_minus_lmm": {
+  "a": "SVM-RBF-gamma1",
+  "b": "LMM",
+  "emails": 9812,
+  "diff_points": 3.098,
+  "ci95": [
+   2.344,
+   3.883
+  ],
+  "a_only_correct": 892,
+  "b_only_correct": 588,
+  "discordant_rate": 0.1508,
+  "per_user_diff_points": {
+   "beck-s": -2.425,
+   "lokay-m": 5.261,
+   "williams-w3": 5.217,
+   "farmer-d": 2.996
+  }
+ },
+ "mechanism": {
+  "default_svm_share_predicted_majority_min": 1.0,
+  "tuned_linear_share_predicted_majority_mean": 0.4402273908620227,
+  "rbf_kernel_min_over_rounds": 0.9996080736871656,
+  "supported": true
+ },
+ "per_user_means": {
+  "beck-s": {
+   "LMM": {
+    "mean": 30.57,
+    "variance": 64.52,
+    "std": 8.032
+   },
+   "GMM": {
+    "mean": 28.878,
+    "variance": 51.274,
+    "std": 7.161
+   },
+   "SVM-p": {
+    "mean": 7.727,
+    "variance": 6.4,
+    "std": 2.53
+   },
+   "SVM-RBF": {
+    "mean": 7.727,
+    "variance": 6.4,
+    "std": 2.53
+   },
+   "SVM-s": {
+    "mean": 7.727,
+    "variance": 6.4,
+    "std": 2.53
+   },
+   "majority": {
+    "mean": 7.727,
+    "variance": 6.4,
+    "std": 2.53
+   },
+   "SVM-linear-tuned": {
+    "mean": 42.696,
+    "variance": 53.449,
+    "std": 7.311
+   },
+   "SVM-RBF-gamma1": {
+    "mean": 28.144,
+    "variance": 58.813,
+    "std": 7.669
+   }
+  },
+  "lokay-m": {
+   "LMM": {
+    "mean": 70.178,
+    "variance": 14.08,
+    "std": 3.752
+   },
+   "GMM": {
+    "mean": 60.544,
+    "variance": 13.134,
+    "std": 3.624
+   },
+   "SVM-p": {
+    "mean": 47.669,
+    "variance": 61.712,
+    "std": 7.856
+   },
+   "SVM-RBF": {
+    "mean": 47.669,
+    "variance": 61.712,
+    "std": 7.856
+   },
+   "SVM-s": {
+    "mean": 47.669,
+    "variance": 61.712,
+    "std": 7.856
+   },
+   "majority": {
+    "mean": 47.669,
+    "variance": 61.712,
+    "std": 7.856
+   },
+   "SVM-linear-tuned": {
+    "mean": 79.628,
+    "variance": 21.959,
+    "std": 4.686
+   },
+   "SVM-RBF-gamma1": {
+    "mean": 75.439,
+    "variance": 25.383,
+    "std": 5.038
+   }
+  },
+  "williams-w3": {
+   "LMM": {
+    "mean": 81.828,
+    "variance": 266.224,
+    "std": 16.316
+   },
+   "GMM": {
+    "mean": 78.78,
+    "variance": 353.15,
+    "std": 18.792
+   },
+   "SVM-p": {
+    "mean": 48.014,
+    "variance": 1916.587,
+    "std": 43.779
+   },
+   "SVM-RBF": {
+    "mean": 48.014,
+    "variance": 1916.587,
+    "std": 43.779
+   },
+   "SVM-s": {
+    "mean": 48.014,
+    "variance": 1916.587,
+    "std": 43.779
+   },
+   "majority": {
+    "mean": 48.014,
+    "variance": 1916.587,
+    "std": 43.779
+   },
+   "SVM-linear-tuned": {
+    "mean": 86.682,
+    "variance": 320.289,
+    "std": 17.897
+   },
+   "SVM-RBF-gamma1": {
+    "mean": 87.043,
+    "variance": 283.392,
+    "std": 16.834
+   }
+  },
+  "farmer-d": {
+   "LMM": {
+    "mean": 58.958,
+    "variance": 57.298,
+    "std": 7.57
+   },
+   "GMM": {
+    "mean": 57.687,
+    "variance": 41.185,
+    "std": 6.418
+   },
+   "SVM-p": {
+    "mean": 29.23,
+    "variance": 101.153,
+    "std": 10.057
+   },
+   "SVM-RBF": {
+    "mean": 29.23,
+    "variance": 101.153,
+    "std": 10.057
+   },
+   "SVM-s": {
+    "mean": 29.23,
+    "variance": 101.153,
+    "std": 10.057
+   },
+   "majority": {
+    "mean": 29.23,
+    "variance": 101.153,
+    "std": 10.057
+   },
+   "SVM-linear-tuned": {
+    "mean": 65.77,
+    "variance": 84.973,
+    "std": 9.218
+   },
+   "SVM-RBF-gamma1": {
+    "mean": 61.955,
+    "variance": 71.811,
+    "std": 8.474
+   }
+  }
+ }
+}

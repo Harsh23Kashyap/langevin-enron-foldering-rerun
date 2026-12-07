@@ -1,0 +1,8 @@
+# Structural numbers shown in the built pages that are not claim values: chart axis ticks in points.
+0
+4
+6
+8
+10
+12
+14

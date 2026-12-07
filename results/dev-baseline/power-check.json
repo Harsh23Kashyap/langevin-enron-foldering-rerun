@@ -1,0 +1,38 @@
+{
+ "dev_user": "sanders-r",
+ "best_default_svm": "SVM-p",
+ "lmm_vs_best_default_svm": {
+  "a": "LMM",
+  "b": "SVM-p",
+  "emails": 1069,
+  "diff_points": 15.061,
+  "ci95": [
+   11.693,
+   18.148
+  ],
+  "a_only_correct": 240,
+  "b_only_correct": 79,
+  "discordant_rate": 0.2984,
+  "per_user_diff_points": {
+   "sanders-r": 15.061
+  },
+  "emails_for_half_width_1pt": 11464
+ },
+ "tuned_linear_vs_lmm": {
+  "a": "SVM-linear-tuned",
+  "b": "LMM",
+  "emails": 1069,
+  "diff_points": 8.793,
+  "ci95": [
+   6.455,
+   11.319
+  ],
+  "a_only_correct": 133,
+  "b_only_correct": 39,
+  "discordant_rate": 0.1609,
+  "per_user_diff_points": {
+   "sanders-r": 8.793
+  },
+  "emails_for_half_width_1pt": 6182
+ }
+}

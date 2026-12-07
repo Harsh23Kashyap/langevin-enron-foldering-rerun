@@ -1,0 +1,92 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked environment (environment/.venv from environment/uv.lock, not rebuilt); PYTHONDONTWRITEBYTECODE=1 and python -B, PYTHONPYCACHEPREFIX pointed at an absent folder so no existing bytecode was read; new run directory results/extension-run-2; the runner checked the seal and the data content hash before starting",
+ "commands": [
+  "cd <root>/toolkit && python3 -m prt heavy -- /usr/bin/env PYTHONDONTWRITEBYTECODE=1 PYTHONPYCACHEPREFIX=<package>/private/no-pycache-rerun <package>/environment/.venv/bin/python -B <package>/scripts/run_extension.py extension-run-2"
+ ],
+ "started": "2026-12-02T08:06:48+0530",
+ "finished": "2026-12-02T08:11:31+0530",
+ "runner_record": "results/extension-run-2-record.json",
+ "runner_exit_code": 0,
+ "receipts": {
+  "beck-s": {
+   "returncode": 0,
+   "seconds": 75.817,
+   "stderr_empty": true
+  },
+  "lokay-m": {
+   "returncode": 0,
+   "seconds": 71.562,
+   "stderr_empty": true
+  },
+  "williams-w3": {
+   "returncode": 0,
+   "seconds": 53.216,
+   "stderr_empty": true
+  },
+  "farmer-d": {
+   "returncode": 0,
+   "seconds": 81.052,
+   "stderr_empty": true
+  }
+ },
+ "progress_lines": 36,
+ "compared": [
+  "analysis.json:primary_decision",
+  "analysis.json:primary_tuned_linear_minus_lmm.diff_points",
+  "analysis.json:per_user_means.beck-s.LMM.mean",
+  "analysis.json:per_user_means.beck-s.GMM.mean",
+  "analysis.json:per_user_means.beck-s.SVM-p.mean",
+  "analysis.json:per_user_means.beck-s.SVM-RBF.mean",
+  "analysis.json:per_user_means.beck-s.SVM-s.mean",
+  "analysis.json:per_user_means.beck-s.majority.mean",
+  "analysis.json:per_user_means.beck-s.SVM-linear-tuned.mean",
+  "analysis.json:per_user_means.beck-s.SVM-RBF-gamma1.mean",
+  "analysis.json:per_user_means.lokay-m.LMM.mean",
+  "analysis.json:per_user_means.lokay-m.GMM.mean",
+  "analysis.json:per_user_means.lokay-m.SVM-p.mean",
+  "analysis.json:per_user_means.lokay-m.SVM-RBF.mean",
+  "analysis.json:per_user_means.lokay-m.SVM-s.mean",
+  "analysis.json:per_user_means.lokay-m.majority.mean",
+  "analysis.json:per_user_means.lokay-m.SVM-linear-tuned.mean",
+  "analysis.json:per_user_means.lokay-m.SVM-RBF-gamma1.mean",
+  "analysis.json:per_user_means.williams-w3.LMM.mean",
+  "analysis.json:per_user_means.williams-w3.GMM.mean",
+  "analysis.json:per_user_means.williams-w3.SVM-p.mean",
+  "analysis.json:per_user_means.williams-w3.SVM-RBF.mean",
+  "analysis.json:per_user_means.williams-w3.SVM-s.mean",
+  "analysis.json:per_user_means.williams-w3.majority.mean",
+  "analysis.json:per_user_means.williams-w3.SVM-linear-tuned.mean",
+  "analysis.json:per_user_means.williams-w3.SVM-RBF-gamma1.mean",
+  "analysis.json:per_user_means.farmer-d.LMM.mean",
+  "analysis.json:per_user_means.farmer-d.GMM.mean",
+  "analysis.json:per_user_means.farmer-d.SVM-p.mean",
+  "analysis.json:per_user_means.farmer-d.SVM-RBF.mean",
+  "analysis.json:per_user_means.farmer-d.SVM-s.mean",
+  "analysis.json:per_user_means.farmer-d.majority.mean",
+  "analysis.json:per_user_means.farmer-d.SVM-linear-tuned.mean",
+  "analysis.json:per_user_means.farmer-d.SVM-RBF-gamma1.mean"
+ ],
+ "excluded_fields": [
+  "timings: rounds[].seconds in the per-user metrics, progress.jsonl time, receipt seconds",
+  "run directory names in receipt commands and record paths"
+ ],
+ "tolerances": {
+  "primary_decision": "exact",
+  "primary_difference_points": 0.1,
+  "per_user_means_points": 0.1
+ },
+ "matched": true,
+ "differences": [],
+ "exact_comparison_beyond_rule": {
+  "analysis.json (whole file)": true,
+  "beck-s-predictions.jsonl.gz (decompressed content)": true,
+  "beck-s.json (rounds.seconds removed)": true,
+  "lokay-m-predictions.jsonl.gz (decompressed content)": true,
+  "lokay-m.json (rounds.seconds removed)": true,
+  "williams-w3-predictions.jsonl.gz (decompressed content)": true,
+  "williams-w3.json (rounds.seconds removed)": true,
+  "farmer-d-predictions.jsonl.gz (decompressed content)": true,
+  "farmer-d.json (rounds.seconds removed)": true
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-02T07:48:13+0530",
+ "files": {
+  "PROTOCOL.md": "d05cb26f57ebaa256bdba136879059c729ff7c7f44c3641e85577cd31f219c1b",
+  "environment/pyproject.toml": "e264fc5fbcd852f092d7eb007f63477b59242d7e8c9b5b6723bc21d5d1868fce",
+  "environment/uv.lock": "619e33bcb33d30bf5a0f12f8682284cba91e498251a58aa2234a407b9765fd73",
+  "scripts/evaluate_user.py": "b4b28ea244a17e2a094057a4787529673fc0d111f6d9f36ecd4725b193146acb",
+  "scripts/run_extension.py": "ed8e1673a9ec7e0bf71eda9b19f093acfe64a38c9799c45285558dfdca14e977",
+  "src/analysis.py": "679fc7f1a3e660562d211da04b9036d05fed6f503d4dc2c2b3f0d967141f7bfd",
+  "src/enron_extract.py": "e87e5a10b9d01ad51c1d3d37ebe31da8a015f01510adb1392504df9531581b48",
+  "src/foldering.py": "7592f5810e3f05d009b06ea91766132298daa1726d4c9195317015f5dec2ee6b",
+  "tests/test_foldering.py": "06c08396999f22caa0f25612a76287c4176bd9fa6b84f61056a02200cc0a21e7",
+  "tests/test_runner.py": "a6b59700cb090a51223e5031d6b21f7a3386001053dc8f4c91e306bce96e0fcf"
+ }
+}

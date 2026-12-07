@@ -1,0 +1,655 @@
+{
+ "validator": "validate/validate_extension.py",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "PROTOCOL.md": "3f3ed0946cbf70b5ad02ba5917698bb61ce9453f61f77d7c7fd5ea46a33217cd",
+  "results/freeze.json": "2cc5081412493bc01e07909e91bb76d38f742968f998f003cda2696097277315",
+  "results/extension-run.json": "ab06d239773a22f6b646df2e65e7dfc026acd52b038d06caf3bf3798f05377e6",
+  "results/extension-run-as-written.json": "1ebd5fa2088fd2890b8ea136e4634f46ba620cd47bf2023cdb9b421a0c98b746",
+  "results/extension-run-1/analysis.json": "637cb2203bb5b432031fcccaa96644f06b3d8aedf72dfb503f7a4e55090497d7",
+  "results/extension-run-1/progress.jsonl": "02c5baefdc7e412f780dae77a7e02651359e79ff15effc203548c8da79baf500",
+  "results/extension-run-1/beck-s.json": "f0eb9584ed6afc23fda6f3a62c99abf274b8960bc653041ceadf85d8165b093f",
+  "results/extension-run-1/beck-s-predictions.jsonl.gz": "ae855bd19336cadc62cadb34c3693e2b3b4195015f4b059ba93d42de696d27b0",
+  "results/extension-run-1/receipt-beck-s.json.gz": "fe4244979640716784f191fa37d0e4ec1dc99f1803ea2ce23a7052282d85742a",
+  "results/extension-run-1/lokay-m.json": "aa52fd8a4b36b5188bdf861c577c09d582e0eb80b60d4c180d75431d76c97bf6",
+  "results/extension-run-1/lokay-m-predictions.jsonl.gz": "26ebcc28345cbed1b28f2fcdd8af6860378615c184842b054d050282ba81aa52",
+  "results/extension-run-1/receipt-lokay-m.json.gz": "dc2eb1fa288f7fab1b157cd644932fc216f87481ecca717cbeb59b55b3df2a95",
+  "results/extension-run-1/williams-w3.json": "3a763fe7120906d80fae89529d278cb45c838732abea3862a9bd1d7928f7df15",
+  "results/extension-run-1/williams-w3-predictions.jsonl.gz": "ef6a42492c21f265bf585d0d2494cf2d5ea3bf29fd99ceeafa8f1d123944fce9",
+  "results/extension-run-1/receipt-williams-w3.json.gz": "d49ee9fb35a128a070a9da23672da760fa25de250f178ed706ebbce5374317a6",
+  "results/extension-run-1/farmer-d.json": "c0ad6dc0a362fc08496568f61d16f137f947bc2dcffbb571c6ad78b08c281129",
+  "results/extension-run-1/farmer-d-predictions.jsonl.gz": "ac2b359bdee6bf02c8c1033645c065f466e205c0ea1590f2d348c1377114dfe2",
+  "results/extension-run-1/receipt-farmer-d.json.gz": "227e4a7a0b7e47e40a5bfa5c064c3a83b724b7fc2839505cb9c3d3c78931fc4b",
+  "../../cache/datasets/enron/seven-users-20150507.jsonl.gz": "8fc1c4c9cd97daadd3a417e8931cba8dd4a494618b443a225116cd5f12189300"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "data content hash equals PROTOCOL.md",
+   "ok": true,
+   "detail": "decompressed sha256 d7ec05b4ae9d3fb982030a86699588685c2650fea7acdc882dd4a9bc02cfc03d"
+  },
+  {
+   "name": "sealed files match results/freeze.json",
+   "ok": true,
+   "detail": "12 files, changed: []"
+  },
+  {
+   "name": "runner record hash",
+   "ok": true,
+   "detail": "extension-run-as-written.json sha256"
+  },
+  {
+   "name": "runner keys unchanged in extension-run.json",
+   "ok": true,
+   "detail": "changed keys: []"
+  },
+  {
+   "name": "every listed output exists",
+   "ok": true,
+   "detail": "10 outputs, missing []"
+  },
+  {
+   "name": "receipt beck-s",
+   "ok": true,
+   "detail": "exit 0, stdout means equal metrics means, data sha256 recorded"
+  },
+  {
+   "name": "receipt lokay-m",
+   "ok": true,
+   "detail": "exit 0, stdout means equal metrics means, data sha256 recorded"
+  },
+  {
+   "name": "receipt williams-w3",
+   "ok": true,
+   "detail": "exit 0, stdout means equal metrics means, data sha256 recorded"
+  },
+  {
+   "name": "receipt farmer-d",
+   "ok": true,
+   "detail": "exit 0, stdout means equal metrics means, data sha256 recorded"
+  },
+  {
+   "name": "cohort as registered",
+   "ok": true,
+   "detail": "['beck-s', 'lokay-m', 'williams-w3', 'farmer-d']"
+  },
+  {
+   "name": "test emails per user equal the protocol",
+   "ok": true,
+   "detail": "{'beck-s': 1773, 'lokay-m': 2243, 'williams-w3': 2492, 'farmer-d': 3304}"
+  },
+  {
+   "name": "pooled test emails 9,812",
+   "ok": true,
+   "detail": "9812"
+  },
+  {
+   "name": "beck-s: fields and label range",
+   "ok": true,
+   "detail": "1773 lines, 101 folders"
+  },
+  {
+   "name": "beck-s: no repeated email",
+   "ok": true,
+   "detail": "0 repeats"
+  },
+  {
+   "name": "beck-s: lines ordered by round then email",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "beck-s: metrics header",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "beck-s: 10 equal chronological splits",
+   "ok": true,
+   "detail": "split sizes [197, 198], emails 1971"
+  },
+  {
+   "name": "beck-s: round r tests split r+1 and trains on splits 1 to r",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "beck-s: majority rule predicts one folder per round",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "beck-s: per-round accuracies recomputed",
+   "ok": true,
+   "detail": "9 rounds x 8 methods"
+  },
+  {
+   "name": "beck-s: share predicted majority recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "beck-s: per-user mean, variance and std recomputed",
+   "ok": true,
+   "detail": "mean over 9 rounds of accuracy x 100, ddof 0"
+  },
+  {
+   "name": "beck-s: progress.jsonl accuracies",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lokay-m: fields and label range",
+   "ok": true,
+   "detail": "2243 lines, 11 folders"
+  },
+  {
+   "name": "lokay-m: no repeated email",
+   "ok": true,
+   "detail": "0 repeats"
+  },
+  {
+   "name": "lokay-m: lines ordered by round then email",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lokay-m: metrics header",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lokay-m: 10 equal chronological splits",
+   "ok": true,
+   "detail": "split sizes [249, 250], emails 2493"
+  },
+  {
+   "name": "lokay-m: round r tests split r+1 and trains on splits 1 to r",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lokay-m: majority rule predicts one folder per round",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lokay-m: per-round accuracies recomputed",
+   "ok": true,
+   "detail": "9 rounds x 8 methods"
+  },
+  {
+   "name": "lokay-m: share predicted majority recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lokay-m: per-user mean, variance and std recomputed",
+   "ok": true,
+   "detail": "mean over 9 rounds of accuracy x 100, ddof 0"
+  },
+  {
+   "name": "lokay-m: progress.jsonl accuracies",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "williams-w3: fields and label range",
+   "ok": true,
+   "detail": "2492 lines, 18 folders"
+  },
+  {
+   "name": "williams-w3: no repeated email",
+   "ok": true,
+   "detail": "0 repeats"
+  },
+  {
+   "name": "williams-w3: lines ordered by round then email",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "williams-w3: metrics header",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "williams-w3: 10 equal chronological splits",
+   "ok": true,
+   "detail": "split sizes [276, 277], emails 2769"
+  },
+  {
+   "name": "williams-w3: round r tests split r+1 and trains on splits 1 to r",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "williams-w3: majority rule predicts one folder per round",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "williams-w3: per-round accuracies recomputed",
+   "ok": true,
+   "detail": "9 rounds x 8 methods"
+  },
+  {
+   "name": "williams-w3: share predicted majority recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "williams-w3: per-user mean, variance and std recomputed",
+   "ok": true,
+   "detail": "mean over 9 rounds of accuracy x 100, ddof 0"
+  },
+  {
+   "name": "williams-w3: progress.jsonl accuracies",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "farmer-d: fields and label range",
+   "ok": true,
+   "detail": "3304 lines, 25 folders"
+  },
+  {
+   "name": "farmer-d: no repeated email",
+   "ok": true,
+   "detail": "0 repeats"
+  },
+  {
+   "name": "farmer-d: lines ordered by round then email",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "farmer-d: metrics header",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "farmer-d: 10 equal chronological splits",
+   "ok": true,
+   "detail": "split sizes [367, 368], emails 3672"
+  },
+  {
+   "name": "farmer-d: round r tests split r+1 and trains on splits 1 to r",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "farmer-d: majority rule predicts one folder per round",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "farmer-d: per-round accuracies recomputed",
+   "ok": true,
+   "detail": "9 rounds x 8 methods"
+  },
+  {
+   "name": "farmer-d: share predicted majority recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "farmer-d: per-user mean, variance and std recomputed",
+   "ok": true,
+   "detail": "mean over 9 rounds of accuracy x 100, ddof 0"
+  },
+  {
+   "name": "farmer-d: progress.jsonl accuracies",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "progress.jsonl line count",
+   "ok": true,
+   "detail": "36"
+  },
+  {
+   "name": "best default SVM is a pooled maximum",
+   "ok": true,
+   "detail": "tied at 3368 correct: ['SVM-p', 'SVM-RBF', 'SVM-s']"
+  },
+  {
+   "name": "primary_tuned_linear_minus_lmm: methods named",
+   "ok": true,
+   "detail": "SVM-linear-tuned minus LMM"
+  },
+  {
+   "name": "primary_tuned_linear_minus_lmm: pooled difference",
+   "ok": true,
+   "detail": "recomputed 7.8781, reported 7.878"
+  },
+  {
+   "name": "primary_tuned_linear_minus_lmm: discordant counts",
+   "ok": true,
+   "detail": "1212 and 439"
+  },
+  {
+   "name": "primary_tuned_linear_minus_lmm: per-user differences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary_tuned_linear_minus_lmm: bootstrap interval within 0.15 points",
+   "ok": true,
+   "detail": "recomputed [7.052, 8.693], reported [7.052, 8.693]"
+  },
+  {
+   "name": "lmm_minus_gmm: methods named",
+   "ok": true,
+   "detail": "LMM minus GMM"
+  },
+  {
+   "name": "lmm_minus_gmm: pooled difference",
+   "ok": true,
+   "detail": "recomputed 3.7097, reported 3.71"
+  },
+  {
+   "name": "lmm_minus_gmm: discordant counts",
+   "ok": true,
+   "detail": "1123 and 759"
+  },
+  {
+   "name": "lmm_minus_gmm: per-user differences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lmm_minus_gmm: bootstrap interval within 0.15 points",
+   "ok": true,
+   "detail": "recomputed [2.813, 4.627], reported [2.813, 4.627]"
+  },
+  {
+   "name": "rbf_gamma1_minus_lmm: methods named",
+   "ok": true,
+   "detail": "SVM-RBF-gamma1 minus LMM"
+  },
+  {
+   "name": "rbf_gamma1_minus_lmm: pooled difference",
+   "ok": true,
+   "detail": "recomputed 3.0982, reported 3.098"
+  },
+  {
+   "name": "rbf_gamma1_minus_lmm: discordant counts",
+   "ok": true,
+   "detail": "892 and 588"
+  },
+  {
+   "name": "rbf_gamma1_minus_lmm: per-user differences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "rbf_gamma1_minus_lmm: bootstrap interval within 0.15 points",
+   "ok": true,
+   "detail": "recomputed [2.344, 3.883], reported [2.344, 3.883]"
+  },
+  {
+   "name": "positive_control_lmm_minus_best_default_svm: methods named",
+   "ok": true,
+   "detail": "LMM minus SVM-p"
+  },
+  {
+   "name": "positive_control_lmm_minus_best_default_svm: pooled difference",
+   "ok": true,
+   "detail": "recomputed 27.8740, reported 27.874"
+  },
+  {
+   "name": "positive_control_lmm_minus_best_default_svm: discordant counts",
+   "ok": true,
+   "detail": "3340 and 605"
+  },
+  {
+   "name": "positive_control_lmm_minus_best_default_svm: per-user differences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "positive_control_lmm_minus_best_default_svm: bootstrap interval within 0.15 points",
+   "ok": true,
+   "detail": "recomputed [26.733, 28.995], reported [26.733, 28.995]"
+  },
+  {
+   "name": "floors recomputed",
+   "ok": true,
+   "detail": "{'precision_floor_met': True, 'discordant_floor_met': True}"
+  },
+  {
+   "name": "primary decision region recomputed",
+   "ok": true,
+   "detail": "recomputed 'tuned linear SVM ahead', reported 'tuned linear SVM ahead by more than the margin'"
+  },
+  {
+   "name": "mechanism values recomputed",
+   "ok": true,
+   "detail": "36 rounds, majority share min 1.0, RBF min 0.99961"
+  },
+  {
+   "name": "default gamma equals 1/d and RBF values respect exp(-2/d)",
+   "ok": true,
+   "detail": "kernel values are taken from the metrics files; the vectors are not rebuilt here"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap the first and last prediction lines of beck-s",
+   "rejected": true,
+   "failed_checks": [
+    "beck-s: lines ordered by round then email"
+   ]
+  },
+  {
+   "name": "reorder: swap the round numbers of two lokay-m emails",
+   "rejected": true,
+   "failed_checks": [
+    "lokay-m: lines ordered by round then email",
+    "lokay-m: round r tests split r+1 and trains on splits 1 to r",
+    "lokay-m: per-round accuracies recomputed",
+    "lokay-m: share predicted majority recomputed",
+    "lokay-m: per-user mean, variance and std recomputed"
+   ]
+  },
+  {
+   "name": "score change: primary difference in analysis.json plus 0.1 points",
+   "rejected": true,
+   "failed_checks": [
+    "primary_tuned_linear_minus_lmm: pooled difference"
+   ]
+  },
+  {
+   "name": "score change: one lokay-m round accuracy of the LMM plus 0.01",
+   "rejected": true,
+   "failed_checks": [
+    "lokay-m: per-round accuracies recomputed",
+    "lokay-m: progress.jsonl accuracies"
+   ]
+  },
+  {
+   "name": "score change: one wrong tuned linear SVM prediction made correct (williams-w3)",
+   "rejected": true,
+   "failed_checks": [
+    "williams-w3: per-round accuracies recomputed",
+    "williams-w3: share predicted majority recomputed",
+    "williams-w3: per-user mean, variance and std recomputed",
+    "primary_tuned_linear_minus_lmm: pooled difference",
+    "primary_tuned_linear_minus_lmm: discordant counts",
+    "primary_tuned_linear_minus_lmm: per-user differences"
+   ]
+  },
+  {
+   "name": "score change: primary interval lower bound minus 0.5 points",
+   "rejected": true,
+   "failed_checks": [
+    "primary_tuned_linear_minus_lmm: bootstrap interval within 0.15 points"
+   ]
+  },
+  {
+   "name": "membership change: drop one farmer-d test email",
+   "rejected": true,
+   "failed_checks": [
+    "test emails per user equal the protocol",
+    "pooled test emails 9,812",
+    "farmer-d: round r tests split r+1 and trains on splits 1 to r",
+    "farmer-d: per-round accuracies recomputed",
+    "farmer-d: share predicted majority recomputed",
+    "farmer-d: per-user mean, variance and std recomputed"
+   ]
+  },
+  {
+   "name": "membership change: repeat one farmer-d test email",
+   "rejected": true,
+   "failed_checks": [
+    "test emails per user equal the protocol",
+    "pooled test emails 9,812",
+    "farmer-d: no repeated email",
+    "farmer-d: round r tests split r+1 and trains on splits 1 to r",
+    "farmer-d: per-round accuracies recomputed",
+    "farmer-d: share predicted majority recomputed"
+   ]
+  },
+  {
+   "name": "membership change: kitchen-l in place of farmer-d in the cohort",
+   "rejected": true,
+   "failed_checks": [
+    "cohort as registered"
+   ]
+  },
+  {
+   "name": "label flip: true folder of one beck-s email changed",
+   "rejected": true,
+   "failed_checks": [
+    "beck-s: per-round accuracies recomputed",
+    "beck-s: per-user mean, variance and std recomputed",
+    "positive_control_lmm_minus_best_default_svm: pooled difference",
+    "positive_control_lmm_minus_best_default_svm: discordant counts",
+    "positive_control_lmm_minus_best_default_svm: per-user differences"
+   ]
+  },
+  {
+   "name": "label flip: h1_supported set to false",
+   "rejected": true,
+   "failed_checks": [
+    "primary decision region recomputed"
+   ]
+  },
+  {
+   "name": "hash: one byte changed in extension-run-as-written.json",
+   "rejected": true,
+   "failed_checks": [
+    "runner record hash",
+    "runner keys unchanged in extension-run.json"
+   ]
+  },
+  {
+   "name": "hash: one sealed file changed",
+   "rejected": true,
+   "failed_checks": [
+    "sealed files match results/freeze.json"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_tuned_linear_minus_lmm": {
+   "a": "SVM-linear-tuned",
+   "b": "LMM",
+   "diff_points": 7.8781,
+   "a_only_correct": 1212,
+   "b_only_correct": 439,
+   "ci95": [
+    7.052,
+    8.693
+   ],
+   "per_user_diff_points": {
+    "beck-s": 12.1263,
+    "lokay-m": 9.4516,
+    "williams-w3": 4.8555,
+    "farmer-d": 6.8099
+   }
+  },
+  "lmm_minus_gmm": {
+   "a": "LMM",
+   "b": "GMM",
+   "diff_points": 3.7097,
+   "a_only_correct": 1123,
+   "b_only_correct": 759,
+   "ci95": [
+    2.813,
+    4.627
+   ],
+   "per_user_diff_points": {
+    "beck-s": 1.692,
+    "lokay-m": 9.63,
+    "williams-w3": 3.0498,
+    "farmer-d": 1.2712
+   }
+  },
+  "rbf_gamma1_minus_lmm": {
+   "a": "SVM-RBF-gamma1",
+   "b": "LMM",
+   "diff_points": 3.0982,
+   "a_only_correct": 892,
+   "b_only_correct": 588,
+   "ci95": [
+    2.344,
+    3.883
+   ],
+   "per_user_diff_points": {
+    "beck-s": -2.4253,
+    "lokay-m": 5.2608,
+    "williams-w3": 5.2167,
+    "farmer-d": 2.9964
+   }
+  },
+  "positive_control_lmm_minus_best_default_svm": {
+   "a": "LMM",
+   "b": "SVM-p",
+   "diff_points": 27.874,
+   "a_only_correct": 3340,
+   "b_only_correct": 605,
+   "ci95": [
+    26.733,
+    28.995
+   ],
+   "per_user_diff_points": {
+    "beck-s": 22.8426,
+    "lokay-m": 22.5145,
+    "williams-w3": 33.8283,
+    "farmer-d": 29.7215
+   }
+  },
+  "primary_endpoint": 7.8781,
+  "primary_region": "tuned linear SVM ahead",
+  "h1_supported": true,
+  "floors": {
+   "precision_floor_met": true,
+   "discordant_floor_met": true
+  },
+  "mechanism": {
+   "default_svm_share_predicted_majority_min": 1.0,
+   "rbf_kernel_min_over_rounds": 0.9996080736871656,
+   "supported": true
+  },
+  "test_emails": {
+   "beck-s": 1773,
+   "lokay-m": 2243,
+   "williams-w3": 2492,
+   "farmer-d": 3304
+  }
+ },
+ "tolerances": {
+  "rounded_values": 0.0006,
+  "per_round_accuracy": 1e-12,
+  "bootstrap_interval_points": 0.15,
+  "counts": "exact"
+ },
+ "not_recomputed": [
+  "kernel values (need the term vectors; only their reported minimum, gamma and bound are checked)",
+  "test_unseen_folder (needs split 1 labels, which no prediction file holds)",
+  "the classifiers themselves (this file does not refit any model)"
+ ]
+}

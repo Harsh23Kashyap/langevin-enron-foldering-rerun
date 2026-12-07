@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["langevin-foldering-prefs"],
+  "steps": [
+    {"name": "choose lokay-m", "actions": [{"click": "label:has([data-mailbox=lokay-m])"}], "expect": [{"text": ["#case-value", "^9\\.452$"]}, {"text": ["#relation", "above the pooled interval"]}]},
+    {"name": "compare with farmer-d", "actions": [{"select": ["#compare", "farmer-d"]}], "expect": [{"text": ["#relation", "larger for lokay-m than for farmer-d"]}, {"count": [".strip .ring", 1]}]},
+    {"name": "choose williams-w3", "actions": [{"click": "label:has([data-mailbox=williams-w3])"}], "expect": [{"text": ["#case-value", "^4\\.856$"]}, {"text": ["#relation", "smaller for williams-w3"]}]},
+    {"name": "open limits", "actions": [{"click": "#limits summary"}], "expect": [{"visible": "#claim-C13"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}, {"visible": "#motion-note"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "Paused"]}]},
+  "colorSchemes": ["dark"],
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 8
+}

@@ -1,0 +1,31 @@
+{
+ "ran": true,
+ "command": "PYTHONPATH=../../toolkit python3 -m prt heavy -- environment/.venv/bin/python scripts/run_extension.py",
+ "cwd": "package folder",
+ "started": "2026-12-02T07:58:17+0530",
+ "finished": "2026-12-02T08:02:57+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/extension-run-1/analysis.json",
+  "results/extension-run-1/beck-s.json",
+  "results/extension-run-1/farmer-d.json",
+  "results/extension-run-1/lokay-m.json",
+  "results/extension-run-1/williams-w3.json",
+  "results/extension-run-1/beck-s-predictions.jsonl.gz",
+  "results/extension-run-1/farmer-d-predictions.jsonl.gz",
+  "results/extension-run-1/lokay-m-predictions.jsonl.gz",
+  "results/extension-run-1/williams-w3-predictions.jsonl.gz",
+  "results/extension-run-1/progress.jsonl"
+ ],
+ "receipts": 4,
+ "failure_kept": false,
+ "exit_codes": {
+  "beck-s": 0,
+  "lokay-m": 0,
+  "williams-w3": 0,
+  "farmer-d": 0
+ },
+ "runner_record": "results/extension-run-as-written.json",
+ "runner_record_sha256": "1ebd5fa2088fd2890b8ea136e4634f46ba620cd47bf2023cdb9b421a0c98b746",
+ "record_note": "scripts/run_extension.py wrote ran, exit_code, failure_kept, exit_codes and outputs; its bytes are kept unchanged in runner_record. command, cwd, started, finished and receipts were added after the run from the launch shell's timestamps and the run directory, and outputs gained the 4 prediction files and progress.jsonl."
+}

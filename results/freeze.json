@@ -1,0 +1,18 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-02T07:54:30+0530",
+ "files": {
+  "AMENDMENT-1.md": "ef54b38315a95550b03a80d9bedbb690cc911ed505d5b82bd5e811adee0ad0a9",
+  "PROTOCOL.md": "3f3ed0946cbf70b5ad02ba5917698bb61ce9453f61f77d7c7fd5ea46a33217cd",
+  "environment/pyproject.toml": "e264fc5fbcd852f092d7eb007f63477b59242d7e8c9b5b6723bc21d5d1868fce",
+  "environment/uv.lock": "619e33bcb33d30bf5a0f12f8682284cba91e498251a58aa2234a407b9765fd73",
+  "scripts/evaluate_user.py": "01b9f62306f8f4bf63b8b1b7fdc078b1f6859d75b0f660b8227d909f43d614ab",
+  "scripts/run_extension.py": "4bb2f15daafffefc26bfb1de2bffa621ae4cae74b2b6eecb0eb6a4a7cb184af3",
+  "src/analysis.py": "679fc7f1a3e660562d211da04b9036d05fed6f503d4dc2c2b3f0d967141f7bfd",
+  "src/enron_extract.py": "933a52476982c94891dc659cacf7e6d60f84506c5b498a018653add269b392a2",
+  "src/foldering.py": "7592f5810e3f05d009b06ea91766132298daa1726d4c9195317015f5dec2ee6b",
+  "src/paths.py": "a2b26564ad9e0d318e57e72f55543211be8b032d68ff9d7112cddc0db6ca076a",
+  "tests/test_foldering.py": "06c08396999f22caa0f25612a76287c4176bd9fa6b84f61056a02200cc0a21e7",
+  "tests/test_runner.py": "a6b59700cb090a51223e5031d6b21f7a3386001053dc8f4c91e306bce96e0fcf"
+ }
+}

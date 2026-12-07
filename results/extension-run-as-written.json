@@ -1,0 +1,18 @@
+{
+ "ran": true,
+ "exit_code": 0,
+ "failure_kept": false,
+ "exit_codes": {
+  "beck-s": 0,
+  "lokay-m": 0,
+  "williams-w3": 0,
+  "farmer-d": 0
+ },
+ "outputs": [
+  "results/extension-run-1/analysis.json",
+  "results/extension-run-1/beck-s.json",
+  "results/extension-run-1/farmer-d.json",
+  "results/extension-run-1/lokay-m.json",
+  "results/extension-run-1/williams-w3.json"
+ ]
+}

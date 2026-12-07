@@ -1,0 +1,14 @@
+[project]
+name = "lmm-enron-foldering"
+version = "0.1.0"
+description = "Langevin mixture against SVM baselines on Enron email folders"
+requires-python = "==3.14.*"
+dependencies = [
+    "numpy==2.3.5",
+    "scipy==1.18.1",
+    "scikit-learn==1.9.1",
+    "pytest==9.0.2",
+]
+
+[tool.uv]
+package = false

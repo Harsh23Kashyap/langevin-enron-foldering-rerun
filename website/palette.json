@@ -1,0 +1,148 @@
+{
+ "pairs": [
+  {
+   "name": "light text on page",
+   "fg": "#1e1b16",
+   "bg": "#f6f3ec",
+   "kind": "text"
+  },
+  {
+   "name": "light text on folder",
+   "fg": "#1e1b16",
+   "bg": "#fffdf8",
+   "kind": "text"
+  },
+  {
+   "name": "light secondary on page",
+   "fg": "#4a453b",
+   "bg": "#f6f3ec",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on folder",
+   "fg": "#5f594d",
+   "bg": "#fffdf8",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on page",
+   "fg": "#5f594d",
+   "bg": "#f6f3ec",
+   "kind": "text"
+  },
+  {
+   "name": "light text on tab",
+   "fg": "#1e1b16",
+   "bg": "#eadbb2",
+   "kind": "text"
+  },
+  {
+   "name": "light accent ink on folder",
+   "fg": "#09494e",
+   "bg": "#fffdf8",
+   "kind": "text"
+  },
+  {
+   "name": "light accent ink on page",
+   "fg": "#09494e",
+   "bg": "#f6f3ec",
+   "kind": "text"
+  },
+  {
+   "name": "light button text on accent",
+   "fg": "#fffdf8",
+   "bg": "#09494e",
+   "kind": "text"
+  },
+  {
+   "name": "light accent ink on band",
+   "fg": "#09494e",
+   "bg": "#dcebea",
+   "kind": "text"
+  },
+  {
+   "name": "light chart dots on folder",
+   "fg": "#6f685b",
+   "bg": "#fffdf8",
+   "kind": "ui"
+  },
+  {
+   "name": "light control border on folder",
+   "fg": "#8a8273",
+   "bg": "#fffdf8",
+   "kind": "ui"
+  },
+  {
+   "name": "light focus ring on page",
+   "fg": "#09494e",
+   "bg": "#f6f3ec",
+   "kind": "ui"
+  },
+  {
+   "name": "dark text on page",
+   "fg": "#efe9dd",
+   "bg": "#181613",
+   "kind": "text"
+  },
+  {
+   "name": "dark text on folder",
+   "fg": "#efe9dd",
+   "bg": "#221f1a",
+   "kind": "text"
+  },
+  {
+   "name": "dark secondary on page",
+   "fg": "#cfc7b8",
+   "bg": "#181613",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on folder",
+   "fg": "#ada593",
+   "bg": "#221f1a",
+   "kind": "text"
+  },
+  {
+   "name": "dark text on tab",
+   "fg": "#efe9dd",
+   "bg": "#3a3326",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent ink on folder",
+   "fg": "#7cc8cc",
+   "bg": "#221f1a",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent ink on page",
+   "fg": "#7cc8cc",
+   "bg": "#181613",
+   "kind": "text"
+  },
+  {
+   "name": "dark button text on accent",
+   "fg": "#10201f",
+   "bg": "#7cc8cc",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent ink on band",
+   "fg": "#7cc8cc",
+   "bg": "#1d3333",
+   "kind": "text"
+  },
+  {
+   "name": "dark chart dots on folder",
+   "fg": "#9d9583",
+   "bg": "#221f1a",
+   "kind": "ui"
+  },
+  {
+   "name": "dark control border on folder",
+   "fg": "#878070",
+   "bg": "#221f1a",
+   "kind": "ui"
+  }
+ ]
+}
