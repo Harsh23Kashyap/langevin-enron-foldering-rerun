@@ -311,11 +311,14 @@ function render(data: StudyData): void {
   update();
 }
 
-async function start(): Promise<void> {
+const retry = document.querySelector<HTMLButtonElement>("#retry")!;
+
+async function start(retrying = false): Promise<void> {
+  if (retrying) retry.setAttribute("aria-disabled", "true");
   status.classList.remove("done");
   status.setAttribute("aria-busy", "true");
   status.textContent = "Loading saved results";
-  errorBox.hidden = true;
+  if (!retrying) errorBox.hidden = true;
   try {
     const data = await loadData();
     if (!Array.isArray(data.cases) || typeof data.pooled !== "object") throw new Error("unexpected data shape");
@@ -325,14 +328,26 @@ async function start(): Promise<void> {
     status.setAttribute("aria-busy", "false");
     status.textContent = "Data loaded";
     status.classList.add("done");
+    // A keyboard retry should resume at the study, unless the reader moved focus.
+    const focusResults = document.activeElement === retry;
+    errorBox.hidden = true;
+    if (focusResults) {
+      const heading = [...document.querySelectorAll<HTMLElement>("h1")].find((item) => item.getClientRects().length > 0)!;
+      heading.tabIndex = -1;
+      heading.focus();
+    }
   } catch {
     app.hidden = true;
     app.removeAttribute("data-ready");
     status.setAttribute("aria-busy", "false");
     status.textContent = "";
     errorBox.hidden = false;
+  } finally {
+    retry.removeAttribute("aria-disabled");
   }
 }
 
-document.querySelector("#retry")!.addEventListener("click", () => void start());
+retry.addEventListener("click", () => {
+  if (retry.getAttribute("aria-disabled") !== "true") void start(true);
+});
 void start();
