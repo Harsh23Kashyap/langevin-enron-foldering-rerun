@@ -1,5 +1,7 @@
 # Langevin mixture email foldering on Enron, rerun with a tuned SVM control
 
+[Study website](https://harsh23kashyap.github.io/langevin-enron-foldering-rerun/)
+
 An independent reimplementation of the Enron email foldering experiment in O. Amayri, "Statistical Analysis of Spherical Data: Clustering, Feature Selection and Applications", Ph.D. thesis, Concordia University, 2014, Section 2.4.2 and Table 2.5 (https://spectrum.library.concordia.ca/978684/1/Amayri_PhD_F2014.pdf), with one pre-registered extension. No code or outputs were released with the thesis, so everything here is our own code run on the CMU Enron release of May 7, 2015.
 
 ## Question
