@@ -133,3 +133,19 @@ details li { margin-bottom: 8px; }
 }
 
 @media print { .actions, .controls, #status { display: none; } .folder, details { box-shadow: none; break-inside: avoid; } }
+
+.phone-mailboxes { display: none; }
+@media (max-width: 720px) {
+  .strip { display: none; }
+  .phone-mailboxes { display: grid; gap: .65rem; padding: .2rem .35rem; }
+  .phone-mailboxes p { margin: 0; color: var(--muted); }
+  .phone-mailbox { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: .25rem .65rem; }
+  .phone-mailbox-track { position: relative; grid-column: 1 / -1; height: .65rem; background: var(--hairline); }
+  .phone-mailbox-track > span { position: absolute; height: 100%; }
+  .phone-mailbox-band { background: var(--band); border-inline: 1px solid var(--accent); }
+  .phone-mailbox-margin { border-inline-start: 1px dashed var(--text-2); }
+  .phone-mailbox-dot { width: .62rem; transform: translateX(-50%); border-radius: 50%; background: var(--dot); }
+  .phone-mailbox-dot.selected { background: var(--accent); }
+  .phone-mailbox-dot.compared { outline: 2px solid var(--accent); }
+  .phone-mailbox-dot.pooled { background: var(--text-2); border-radius: 0; }
+}

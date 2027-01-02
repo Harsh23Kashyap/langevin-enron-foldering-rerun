@@ -74,7 +74,23 @@ function stripSvg(cases: Case[], pooled: Pooled, margin: number, prefs: Prefs): 
     if (isCmp) s += `<circle class="ring" cx="${x(r.v)}" cy="${y}" r="11"/>`;
     s += `<text class="value${isSel ? " label-selected" : ""}" x="${x(r.v) + 18}" y="${y + 4}" font-size="12">${fmt(r.v)}</text>`;
   });
-  return s + `</svg>`;
+  const percent = (value: number) => 100 * value / max;
+  const mobile = rows.map((r) => {
+    const selected = r.name === prefs.mailbox;
+    const compared = r.name === prefs.compare;
+    const marker = r.name === "pooled" ? "pooled" : selected ? "selected" : compared ? "compared" : "";
+    const status = selected ? " · selected" : compared ? " · comparison" : "";
+    return `<div class="phone-mailbox">
+      <span>${esc(r.name)}${status}</span><strong>${fmt(r.v)}</strong>
+      <div class="phone-mailbox-track" aria-hidden="true">
+        <span class="phone-mailbox-band" style="left:${percent(lo)}%;width:${percent(hi-lo)}%"></span>
+        <span class="phone-mailbox-margin" style="left:${percent(margin)}%"></span>
+        <span class="phone-mailbox-dot ${marker}" style="left:${percent(r.v)}%"></span>
+      </div>
+    </div>`;
+  }).join("");
+  return s + `</svg><div class="phone-mailboxes">${mobile}
+    <p>Scale: 0–${max} points. Shaded band: pooled 95% CI, ${fmt(lo)}–${fmt(hi)}. Dashed line: ${fmt(margin)}-point margin.</p></div>`;
 }
 
 function render(data: StudyData): void {
